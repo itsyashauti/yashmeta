@@ -87,6 +87,15 @@ const stories: TeamStory[] = [
     tilt: "3deg",
     accent: false,
   },
+  {
+    initial: "K",
+    name: "Komal",
+    image: "/Komal.jpeg",
+    description: "Full-stack developer passionate about building responsive, secure, and user-friendly web applications using modern web technologies.",
+    linkedin: "https://www.linkedin.com/in/komal-pawar-6b7a692a2/",
+    tilt: "-2deg",
+    accent: false,
+  },
 ];
 
 export default function StudentStories() {
